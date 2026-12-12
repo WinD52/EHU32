@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/ehu32-logo-dark.svg" width="400" alt="EHU32">
+  <img src="docs/ehu32-logo-dark.svg" width="560" alt="EHU32">
 </p>
 
 # EHU32 — Bluetooth-аудио для автомобилей GM/Opel
