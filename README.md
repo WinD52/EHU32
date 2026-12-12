@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="docs/ehu32-logo-dark.svg" width="260" alt="EHU32">
+</p>
+
 # EHU32 — Bluetooth-аудио для автомобилей GM/Opel
 
 Bluetooth-аудио для автомобилей GM/Opel на базе ESP32 с поддержкой штатных магнитол, дисплеев и MS-CAN.
